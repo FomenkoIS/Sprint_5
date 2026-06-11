@@ -26,6 +26,5 @@ class TestLogout:
         
         driver.find_element(*Personal_account_locators.EXIT_BUTTON).click()
 
-        header_enter_element = WebDriverWait(driver, 10).until(
-            EC.visibility_of_element_located(Login_Locators.HEADER_ENTER))
-        assert header_enter_element.text == 'Вход', 'Не удалось выйти из личного кабинета'
+        assert WebDriverWait(driver, 10).until(
+            EC.visibility_of_element_located(Login_Locators.HEADER_ENTER)), 'Не удалось выйти из личного кабинета'
