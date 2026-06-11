@@ -21,9 +21,7 @@ class TestPersonalAccount:
             EC.visibility_of_element_located(Main_page_locators.ORDER_BUTTON))
         
         driver.find_element(*Main_page_locators.PERSONAL_ACCOUNT_BUTTON).click()
-
-        profile_button_element = WebDriverWait(driver, 10).until(
-            EC.visibility_of_element_located(Personal_account_locators.PROFILE_BUTTON))
         
-        assert profile_button_element.is_displayed(), "Переход в личный кабинет не выполнен"
+        assert WebDriverWait(driver, 10).until(
+            EC.visibility_of_element_located(Personal_account_locators.PROFILE_BUTTON)), "Переход в личный кабинет не выполнен"
         
