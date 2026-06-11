@@ -35,4 +35,4 @@ def random_user(driver):
     header_login_element = WebDriverWait(driver, 10).until(
         EC.visibility_of_element_located(Login_Locators.HEADER_ENTER))
 
-    yield email, password, driver
+    return email, password, driver
