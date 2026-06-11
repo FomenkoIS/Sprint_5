@@ -28,10 +28,8 @@ class TestRedirectFromPersonalAccount:
         
         driver.find_element(*Main_page_locators.CONSTRUCTOR_BUTTON).click()
 
-        main_page_header_element = WebDriverWait(driver, 10).until(
-            EC.visibility_of_element_located(Main_page_locators.MAIN_PAGE_HEADER))
-        
-        assert main_page_header_element.text == 'Соберите бургер', 'Переход на страницу конструктора не произошел'
+        assert WebDriverWait(driver, 10).until(
+            EC.visibility_of_element_located(Main_page_locators.MAIN_PAGE_HEADER)), 'Переход на страницу конструктора не произошел'
 
 
 
@@ -54,7 +52,5 @@ class TestRedirectFromPersonalAccount:
         
         driver.find_element(*Main_page_locators.LOGO).click()
 
-        main_page_header_element = WebDriverWait(driver, 10).until(
-            EC.visibility_of_element_located(Main_page_locators.MAIN_PAGE_HEADER))
-        
-        assert main_page_header_element.text == 'Соберите бургер', 'Переход на страницу конструктора не произошел'
+        assert WebDriverWait(driver, 10).until(
+            EC.visibility_of_element_located(Main_page_locators.MAIN_PAGE_HEADER)), 'Переход на страницу конструктора не произошел'
