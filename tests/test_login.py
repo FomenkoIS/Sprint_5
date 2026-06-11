@@ -23,11 +23,9 @@ class TestLogin:
         driver.find_element(*Login_Locators.PASSWORD_FIELD).send_keys(password)
         driver.find_element(*Login_Locators.ENTER_BUTTON).click()
 
-        
-        order_button_element = WebDriverWait(driver, 10).until(
-            EC.visibility_of_element_located(Main_page_locators.ORDER_BUTTON))
 
-        assert order_button_element.text == 'Оформить заказ'
+        assert WebDriverWait(driver, 10).until(
+            EC.visibility_of_element_located(Main_page_locators.ORDER_BUTTON))
 
 
 
@@ -44,10 +42,8 @@ class TestLogin:
         driver.find_element(*Login_Locators.PASSWORD_FIELD).send_keys(password)
         driver.find_element(*Login_Locators.ENTER_BUTTON).click()
 
-        order_button_element = WebDriverWait(driver, 10).until(
+        assert WebDriverWait(driver, 10).until(
             EC.visibility_of_element_located(Main_page_locators.ORDER_BUTTON))
-
-        assert order_button_element.text == 'Оформить заказ'
 
 
     def test_login_from_registration_form(self, driver):
@@ -63,10 +59,8 @@ class TestLogin:
         driver.find_element(*Login_Locators.PASSWORD_FIELD).send_keys(password)
         driver.find_element(*Login_Locators.ENTER_BUTTON).click()
 
-        order_button_element = WebDriverWait(driver, 10).until(
+        assert WebDriverWait(driver, 10).until(
             EC.visibility_of_element_located(Main_page_locators.ORDER_BUTTON))
-
-        assert order_button_element.text == 'Оформить заказ'
 
 
 
@@ -84,7 +78,5 @@ class TestLogin:
         driver.find_element(*Login_Locators.PASSWORD_FIELD).send_keys(password)
         driver.find_element(*Login_Locators.ENTER_BUTTON).click()
 
-        order_button_element = WebDriverWait(driver, 10).until(
+        assert WebDriverWait(driver, 10).until(
             EC.visibility_of_element_located(Main_page_locators.ORDER_BUTTON))
-
-        assert order_button_element.text == 'Оформить заказ'

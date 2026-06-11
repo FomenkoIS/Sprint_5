@@ -25,7 +25,7 @@ class Main_page_locators:
     PERSONAL_ACCOUNT_BUTTON = (By.XPATH, './/a[@href="/account"]')
     MAIN_PAGE_HEADER = (By.XPATH, './/h1')
     LOGO = (By.XPATH, './/div/a[@href="/"]')
-    ORDER_BUTTON = (By.XPATH, ".//div[@class='BurgerConstructor_basket__container__2fUl3 mt-10']/button")
+    ORDER_BUTTON = (By.XPATH, ".//div[@class='BurgerConstructor_basket__container__2fUl3 mt-10']/button[text()='Оформить заказ']")
     CONSTRUCTOR_BUTTON = (By.XPATH, './/a[@href="/"]//p[text()="Конструктор"]')
     LOG_ACCOUNT_BUTTON = (By.XPATH, ".//button[text()='Войти в аккаунт']")
     BUNS_BUTTON = (By.XPATH, ".//span[text()='Булки']/..")
